@@ -1,0 +1,10 @@
+# JetBrains stuff
+.idea
+
+# Python stuff
+__pycache__
+.coverage
+htmlcov
+
+# Distribution stuff
+dist
